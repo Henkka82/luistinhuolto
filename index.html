@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taitoluistinhuolto – Taitoluistinten teroitus, terien kiinnitys ja luistinkaupa</title>
+  <title>Taitoluistinhuolto – Taitoluistinten teroitus, terien kiinnitys ja luistinkauppa</title>
   <meta name="description" content="Taitoluistinten teroitus, terien kiinnitys, kenkien muokkaus sekä luistinkenkien ja terien myynti. Teroituspalvelu myös seuroille paikan päällä." />
 
   <script src="https://cdn.tailwindcss.com"></script>
@@ -84,7 +84,7 @@
           </h1>
           <p class="mt-6 text-lg text-slate-300 max-w-2xl leading-relaxed">
             Teroitan taitoluistimet, kiinnitän terät, muokkaan kengät ja myyn luistinkenkiä sekä teriä.
-            Teroituspalvelu myös seuroille paikan päällä – 
+            Teroituspalvelu myös seuroille paikan päällä.
           </p>
           <div class="mt-9 flex flex-col sm:flex-row gap-3">
             <a href="#yhteystiedot" class="inline-flex justify-center items-center px-6 py-3.5 rounded-full bg-ice-400 text-navy-900 font-semibold hover:bg-ice-300 transition shadow-lg shadow-ice-500/20">
@@ -96,16 +96,11 @@
           </div>
         </div>
 
-        <!-- Koristeellinen terä -->
-        <div class="lg:col-span-2 hidden lg:block" aria-hidden="true">
-          <div class="relative rounded-3xl bg-white/5 border border-white/10 p-10 backdrop-blur">
-            <svg viewBox="0 0 320 220" class="w-full text-ice-200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M70 20h40v95h95c22 0 35 14 35 30v10H70z" fill="rgba(255,255,255,.06)"/>
-              <path d="M40 190c60 14 190 14 250-2" stroke="#4fb1dd" stroke-width="4"/>
-              <path d="M60 175h215" />
-              <path d="M95 160v15M135 160v15M185 160v15M235 160v15" />
-            </svg>
-            <div class="absolute inset-x-10 bottom-8 h-px shine"></div>
+        <!-- Hero-kuva -->
+        <div class="lg:col-span-2">
+          <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl shadow-black/40 aspect-[4/3]">
+            <img src="hero.jpg" alt="Valkoinen taitoluistin lumessa vastavalossa" class="absolute inset-0 w-full h-full object-cover" width="1600" height="1200" fetchpriority="high" />
+            <div class="absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
           </div>
         </div>
       </div>
@@ -191,9 +186,10 @@
               Taitoluistimiin erikoistunut, jolla on jo yli 10 vuoden kokemus. Minulta saat kaiken mitä luistinhuollolta tarvitset, teroitukset, terien kiinnitykset ja kenkien muokkaukset – autan valitsemaan uudet kengät ja terät, kun on aika vaihtaa.
             </p>
             <p>
-              Tiedän, että hyvä luistin/terä on luistelijalle tärkeä väline. Siksi teen jokaisen teroituksen, kiinnityksen ja muokkauksen huolellisesti ja ennenkaikkea kuuntelen, mitä luistelija ja valmentaja toivovat.
-              <p></p>
-              Tästä johtuen pystyn antamaan 100% tyytyväisyystakuun!
+              Tiedän, että hyvä luistin/terä on luistelijalle tärkeä väline. Siksi teen jokaisen teroituksen, kiinnityksen ja muokkauksen huolellisesti ja ennen kaikkea kuuntelen, mitä luistelija ja valmentaja toivovat.
+            </p>
+            <p>
+              Tästä johtuen pystyn antamaan 100 % tyytyväisyystakuun!
             </p>
             <!-- Voit lisätä tähän oman tarinasi: taustasi, kokemuksesi ja koulutuksesi. -->
           </div>
@@ -221,26 +217,28 @@
           <p class="mt-4 text-slate-300">Kysy teroituksesta, kengistä, terien kiinnityksestä tai seuran luistinhuollosta. Vastaan mahdollisimman pian.</p>
         </div>
 
-        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
 
           <a href="tel:+358505555865" class="group rounded-2xl bg-white/5 border border-white/10 p-6 hover:bg-white/10 transition">
             <p class="text-xs uppercase tracking-widest text-ice-300">Puhelin</p>
             <p class="mt-2 text-lg font-semibold group-hover:text-ice-200">050-5555865</p>
-  
           </a>
 
           <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-            <p class="text-xs uppercase tracking-widest text-ice-300">Osoite
+            <p class="text-xs uppercase tracking-widest text-ice-300">Osoite</p>
             <p class="mt-2 text-lg font-semibold">Louhelantie 2A<br />11100 Riihimäki</p>
           </div>
 
           <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
             <p class="text-xs uppercase tracking-widest text-ice-300">Aukioloajat</p>
             <p class="mt-2 text-lg font-semibold">Sopimuksen mukaan</p>
+            <p class="text-sm text-slate-300 mt-1">Myös iltaisin ja viikonloppuisin</p>
             <p class="text-sm text-slate-400 mt-1">Varaa aika puhelimella.</p>
           </div>
         </div>
-
+      </div>
+    </section>
+  </main>
 
   <footer class="bg-navy-900 border-t border-white/10 text-slate-400 text-sm">
     <div class="max-w-6xl mx-auto px-5 py-6 flex flex-col sm:flex-row gap-2 justify-between">
